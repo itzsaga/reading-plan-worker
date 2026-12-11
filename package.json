@@ -18,7 +18,7 @@
 		"@cloudflare/workers-types": "4.20260702.1",
 		"@eslint/js": "10.0.1",
 		"eslint": "10.16.0",
-		"eslint-config-prettier": "10.1.9",
+		"eslint-config-prettier": "10.2.0",
 		"miniflare": "4.20260730.0",
 		"prettier": "3.10.2",
 		"typescript": "5.9.3",
