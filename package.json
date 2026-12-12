@@ -19,7 +19,7 @@
 		"@eslint/js": "10.0.1",
 		"eslint": "10.16.0",
 		"eslint-config-prettier": "10.2.0",
-		"miniflare": "4.20260730.0",
+		"miniflare": "5.20261207.1",
 		"prettier": "3.10.2",
 		"typescript": "5.9.3",
 		"typescript-eslint": "8.75.0",
