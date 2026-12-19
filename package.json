@@ -23,7 +23,7 @@
 		"prettier": "3.10.3",
 		"typescript": "5.9.3",
 		"typescript-eslint": "8.76.0",
-		"vitest": "3.2.7",
+		"vitest": "4.1.11",
 		"wrangler": "4.174.0"
 	}
 }
